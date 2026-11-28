@@ -184,7 +184,7 @@ const hideModal = () => {
     const modal = document.getElementById("modal");
     modal.style.display = "none";
 
-    document.removeEventListener("click", hideModal);
+    document.removeEventListener("click", hideModalHandler);
 }
 
 const button = document.getElementById("spin-button");
