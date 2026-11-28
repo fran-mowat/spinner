@@ -1,4 +1,4 @@
-# Spinner – Random Decision Wheel
+# Spinner - Random Decision Wheel
 An interactive random decision wheel built using HTML, CSS and JavaScript. Add your own options, spin the wheel to select a random result, and choose whether to keep or remove the selected option.
 
 ## Live Demo
