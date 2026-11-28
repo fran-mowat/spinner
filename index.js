@@ -35,7 +35,7 @@ const spinWheel = () => {
             modal.style.display = "block";
 
             const selectedText = document.getElementById("selected");
-            selectedText.innerHTML = "Selected value: " + selectedSegment;
+            selectedText.textContent = "Selected value: " + selectedSegment;
 
             spinText.style.display = "inline";
             
