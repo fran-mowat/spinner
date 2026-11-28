@@ -8,8 +8,10 @@ const spinWheel = () => {
     let inputValues = textarea.value.split("\n");
     inputValues = inputValues.filter(item => (item !== ""));
     if (inputValues.length > 0){
-        let value = Math.ceil((Math.random() + 100) * 15);
-        rotation += value;
+        let fullSpins = 5;
+        let extraRotation = Math.floor(Math.random() * 360);
+        rotation += (fullSpins * 360) + extraRotation;
+
         const wheel = document.getElementById("wheel");
         wheel.style.transform = "rotate(" + rotation + "deg)";
         textarea.disabled = "true";
